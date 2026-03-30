@@ -148,7 +148,7 @@ export default function AboutPage() {
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
-            'World's Best Hotel - Travel Excellence Awards 2023',
+          "World's Best Hotel - Travel Excellence Awards 2023",
             'Michelin Guide Best Dining - Culinary Distinction 2023',
             'Luxury Brand Award - Hospitality Sector',
             'Sustainability Leader - Green Hotel Awards 2023',
