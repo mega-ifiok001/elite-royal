@@ -86,12 +86,8 @@ export function Navbar() {
 
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <div className="w-10 h-10 bg-black rounded flex items-center justify-center">
-              <span className="text-white font-bold text-lg">EP</span>
-            </div>
-            <span className="hidden sm:inline text-xl font-serif font-bold text-black">
-              Elite Palace
-            </span>
+           
+            <img src="/elite_royal.png" alt="elite royal logo" className="w-25" />
           </Link>
 
           {/* Desktop Menu */}
